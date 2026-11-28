@@ -1,0 +1,29 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.log
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local datasets and scan results (not part of the source repository)
+/test_datasets/
+/Results/
+*-results.csv
+test-results.csv
+
+# Generated synthesis output
+/neurostatic-output/
+/synthesis_agent/test-output/
+/synthesis_agent/sample-output/

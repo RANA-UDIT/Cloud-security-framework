@@ -1,0 +1,31 @@
+{
+  "primary_region": "centralindia",
+  "secondary_region": "southindia",
+  "currency_code": "USD",
+  "storage_tier": "Hot",
+  "average_stored_gb": 1024,
+  "compute": {
+    "vm_sku": "Standard_B2s",
+    "hours_per_month": 730,
+    "instances": {
+      "Active-Active": {
+        "primary": 2,
+        "secondary": 2
+      },
+      "Active-Passive": {
+        "primary": 2,
+        "secondary": 1
+      }
+    }
+  },
+  "recovery_targets": {
+    "Active-Active": {
+      "rto_minutes": null,
+      "rpo_minutes": null
+    },
+    "Active-Passive": {
+      "rto_minutes": null,
+      "rpo_minutes": null
+    }
+  }
+}

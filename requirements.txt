@@ -1,0 +1,6 @@
+streamlit>=1.36,<2
+pandas>=2.0,<4
+azure-identity>=1.17,<2
+azure-mgmt-resourcegraph>=8,<9
+checkov>=3.2,<4
+bc-python-hcl2>=0.4.5,<1

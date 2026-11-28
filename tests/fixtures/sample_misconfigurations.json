@@ -1,0 +1,16 @@
+[
+  {
+    "id": "DEMO-001",
+    "name_en": "Public storage access",
+    "severity": "critical",
+    "cloud_provider": "azure",
+    "remediation_en": "Disable anonymous access and review network exposure."
+  },
+  {
+    "id": "DEMO-002",
+    "name_en": "Weak transport security",
+    "severity": "medium",
+    "cloud_provider": "azure",
+    "remediation_en": "Require TLS 1.2 or later."
+  }
+]
