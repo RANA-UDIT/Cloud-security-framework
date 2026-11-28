@@ -1,6 +1,6 @@
 # Cloud Security and Resilience Framework
 
-Course project for ELL8287. This provides:
+This Course project provides:
 
 - A read-only Azure Resource Graph (ARG) scanner for selected deployed Storage Account
   properties.
